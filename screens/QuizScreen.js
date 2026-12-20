@@ -34,13 +34,12 @@ const QuizScreen = () => {
   }
 
   const deviceWidth = width < 450 ? "92%" : "80%";
-  const deviceHeight = height < 600 ? 30 : 40;
 
   return (
     <View
       style={[
         styles.screen,
-        { maxWidth: deviceWidth, marginTop: deviceHeight },
+        { maxWidth: deviceWidth },
       ]}
     >
       <QuestionLists quizs={quiz} />
